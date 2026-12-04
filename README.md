@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 12 | 0 | 0 | 2 | 11 |
-| last60d | 2026-10-03 | 0 | 16 | 0 | 0 | 2 | 16 |
-| 90d | 2026-09-03 | 0 | 21 | 0 | 0 | 2 | 21 |
-| last180d | 2026-06-05 | 0 | 46 | 1 | 0 | 5 | 45 |
-| 360d | 2025-12-07 | 1 | 107 | 1 | 1 | 6 | 111 |
-| last720d | 2024-12-12 | 2 | 196 | 1 | 3 | 6 | 207 |
+| 30d | 2026-11-04 | 0 | 11 | 0 | 0 | 2 | 0 |
+| last60d | 2026-10-05 | 0 | 16 | 0 | 0 | 2 | 0 |
+| 90d | 2026-09-05 | 0 | 21 | 0 | 0 | 2 | 0 |
+| last180d | 2026-06-07 | 0 | 46 | 1 | 0 | 5 | 0 |
+| 360d | 2025-12-09 | 1 | 107 | 1 | 1 | 6 | 0 |
+| last720d | 2024-12-14 | 2 | 196 | 1 | 3 | 6 | 207 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for gpg-tui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:55:08Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:04:18Z._
