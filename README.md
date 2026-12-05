@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,781 · **Forks**: 51 · **Open issues**: 61 · **Contributors**: 11
+- **Stars**: 1,782 · **Forks**: 52 · **Open issues**: 61 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 377 · **Open PRs**: 2 · **Closed issues**: 47 · **Open issues**: 14 · **Commits**: 926
+- **Releases**: 34 · **Merged PRs**: 377 · **Open PRs**: 3 · **Closed issues**: 47 · **Open issues**: 14 · **Commits**: 926
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 11 | 0 | 0 | 2 | 0 |
-| last60d | 2026-10-05 | 0 | 16 | 0 | 0 | 2 | 0 |
-| 90d | 2026-09-05 | 0 | 21 | 0 | 0 | 2 | 0 |
-| last180d | 2026-06-07 | 0 | 46 | 1 | 0 | 5 | 0 |
-| 360d | 2025-12-09 | 1 | 107 | 1 | 1 | 6 | 0 |
-| last720d | 2024-12-14 | 2 | 196 | 1 | 3 | 6 | 207 |
+| 30d | 2026-11-05 | 0 | 11 | 1 | 0 | 1 | 11 |
+| last60d | 2026-10-06 | 0 | 16 | 1 | 0 | 2 | 16 |
+| 90d | 2026-09-06 | 0 | 21 | 1 | 0 | 2 | 21 |
+| last180d | 2026-06-08 | 0 | 45 | 2 | 0 | 5 | 45 |
+| 360d | 2025-12-10 | 1 | 107 | 2 | 1 | 6 | 111 |
+| last720d | 2024-12-15 | 2 | 196 | 2 | 3 | 6 | 207 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for gpg-tui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:04:18Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:46:01Z._
