@@ -14,11 +14,11 @@ x install gpg-tui
 
 ## Code insight
 
-Total: **6,797** lines of code across **41** files in the top 5 languages.
+Total: **6,799** lines of code across **41** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 6,578 | 44 | 254 | 32 |
+| Rust | 6,580 | 44 | 254 | 32 |
 | Toml | 144 | 25 | 16 | 4 |
 | Dockerfile | 30 | 0 | 1 | 1 |
 | Sh | 27 | 8 | 7 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.11.2` (2026-04-23)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-05
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 1,782 · **Forks**: 52 · **Open issues**: 61 · **Contributors**: 11
+- **Stars**: 1,782 · **Forks**: 51 · **Open issues**: 61 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 377 · **Open PRs**: 3 · **Closed issues**: 47 · **Open issues**: 14 · **Commits**: 926
+- **Releases**: 34 · **Merged PRs**: 378 · **Open PRs**: 2 · **Closed issues**: 47 · **Open issues**: 14 · **Commits**: 927
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 11 | 1 | 0 | 1 | 11 |
-| last60d | 2026-10-06 | 0 | 16 | 1 | 0 | 2 | 16 |
-| 90d | 2026-09-06 | 0 | 21 | 1 | 0 | 2 | 21 |
-| last180d | 2026-06-08 | 0 | 45 | 2 | 0 | 5 | 45 |
-| 360d | 2025-12-10 | 1 | 107 | 2 | 1 | 6 | 111 |
-| last720d | 2024-12-15 | 2 | 196 | 2 | 3 | 6 | 207 |
+| 30d | 2026-11-06 | 0 | 12 | 0 | 0 | 1 | 9 |
+| last60d | 2026-10-07 | 0 | 17 | 0 | 0 | 2 | 16 |
+| 90d | 2026-09-07 | 0 | 21 | 0 | 0 | 2 | 21 |
+| last180d | 2026-06-09 | 0 | 46 | 1 | 0 | 5 | 46 |
+| 360d | 2025-12-11 | 1 | 108 | 1 | 1 | 6 | 112 |
+| last720d | 2024-12-16 | 2 | 197 | 1 | 3 | 6 | 208 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for gpg-tui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:46:01Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:40:40Z._
