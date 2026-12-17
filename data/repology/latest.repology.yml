@@ -1,3 +1,15 @@
+- repo: nix_stable_24_05
+  srcname: gpg-tui
+  visiblename: gpg-tui
+  version: 0.11.0
+  origversion: null
+  status: outdated
+  summary: Terminal user interface for GnuPG
+  maintainers:
+    - rschuetz17@gmail.com
+    - mail@beyermatthias.de
+  licenses:
+    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: gpg-tui
@@ -152,6 +164,18 @@
   summary: Bash completions for gpg-tui
   maintainers:
     - orhunparmaksiz@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: gpg-tui
+  visiblename: gpg-tui
+  version: 0.11.0
+  origversion: null
+  status: outdated
+  summary: Terminal user interface for GnuPG
+  maintainers:
+    - rschuetz17@gmail.com
+    - mail@beyermatthias.de
   licenses:
     - MIT
 - repo: alpine_3_20
@@ -441,6 +465,71 @@
   licenses:
     - MIT
 - repo: alpine_3_24
+  subrepo: community
+  srcname: gpg-tui
+  binname: gpg-tui-zsh-completion
+  visiblename: gpg-tui-zsh-completion
+  version: 0.11.2
+  origversion: 0.11.2-r0
+  status: newest
+  summary: Zsh completions for gpg-tui
+  maintainers:
+    - orhunparmaksiz@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: gpg-tui
+  binname: gpg-tui
+  visiblename: gpg-tui
+  version: 0.11.2
+  origversion: 0.11.2-r0
+  status: newest
+  summary: Terminal user interface for GnuPG
+  maintainers:
+    - orhunparmaksiz@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: gpg-tui
+  binname: gpg-tui-bash-completion
+  visiblename: gpg-tui-bash-completion
+  version: 0.11.2
+  origversion: 0.11.2-r0
+  status: newest
+  summary: Bash completions for gpg-tui
+  maintainers:
+    - orhunparmaksiz@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: gpg-tui
+  binname: gpg-tui-doc
+  visiblename: gpg-tui-doc
+  version: 0.11.2
+  origversion: 0.11.2-r0
+  status: newest
+  summary: Terminal user interface for GnuPG (documentation)
+  maintainers:
+    - orhunparmaksiz@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: gpg-tui
+  binname: gpg-tui-fish-completion
+  visiblename: gpg-tui-fish-completion
+  version: 0.11.2
+  origversion: 0.11.2-r0
+  status: newest
+  summary: Fish completions for gpg-tui
+  maintainers:
+    - orhunparmaksiz@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
   subrepo: community
   srcname: gpg-tui
   binname: gpg-tui-zsh-completion
@@ -582,7 +671,7 @@
   binname: gpg-tui
   visiblename: security/gpg-tui
   version: 0.11.2
-  origversion: 0.11.2_5
+  origversion: 0.11.2_6
   status: newest
   summary: Terminal User Interface for GnuPG
   maintainers:
@@ -643,30 +732,6 @@
   summary: A terminal user interface for GnuPG
   licenses:
     - MIT
-- repo: nix_stable_24_05
-  srcname: gpg-tui
-  visiblename: gpg-tui
-  version: 0.11.0
-  origversion: null
-  status: outdated
-  summary: Terminal user interface for GnuPG
-  maintainers:
-    - rschuetz17@gmail.com
-    - mail@beyermatthias.de
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: gpg-tui
-  visiblename: gpg-tui
-  version: 0.11.0
-  origversion: null
-  status: outdated
-  summary: Terminal user interface for GnuPG
-  maintainers:
-    - rschuetz17@gmail.com
-    - mail@beyermatthias.de
-  licenses:
-    - MIT
 - repo: nix_stable_25_05
   srcname: gpg-tui
   visiblename: gpg-tui
@@ -703,6 +768,18 @@
     - mail@beyermatthias.de
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: gpg-tui
+  visiblename: gpg-tui
+  version: 0.11.2
+  origversion: null
+  status: newest
+  summary: Terminal user interface for GnuPG
+  maintainers:
+    - nix@dotlambda.de
+    - mail@beyermatthias.de
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: gpg-tui
   visiblename: gpg-tui
@@ -724,24 +801,13 @@
     - gpg-tui-debugsource
   visiblename: gpg-tui
   version: 0.11.2
-  origversion: 0.11.2-1.4
+  origversion: 0.11.2-1.5
   status: newest
   summary: Terminal User Interface for GnuPG
   licenses:
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: gpg-tui
-  binname: gpg-tui
-  visiblename: gpg-tui
-  version: 0.11.2
-  origversion: 0.11.2-1
-  status: newest
-  summary: A terminal user interface for GnuPG
-  licenses:
-    - MIT
 - repo: pkgsrc_2026_2
   srcname: security/gpg-tui
   binname: gpg-tui
