@@ -24,16 +24,6 @@ Total: **6,799** lines of code across **41** files in the top 5 languages.
 | Sh | 27 | 8 | 7 | 2 |
 | Yaml | 18 | 0 | 0 | 2 |
 
-## OpenSSF Scorecard
-
-Overall score: **5 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (-1/10) — Found no human activity in the last 30 changesets
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/orhun/gpg-tui>
@@ -58,12 +48,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 8 | 1 | 0 | 0 | 7 |
-| last60d | 2026-10-25 | 0 | 19 | 1 | 0 | 2 | 18 |
-| 90d | 2026-09-25 | 0 | 21 | 1 | 0 | 2 | 21 |
-| last180d | 2026-06-27 | 0 | 43 | 2 | 0 | 5 | 44 |
-| 360d | 2025-12-29 | 1 | 107 | 2 | 1 | 6 | 108 |
-| last720d | 2025-01-03 | 2 | 196 | 2 | 3 | 6 | 207 |
+| 30d | 2026-11-25 | 0 | 8 | 1 | 0 | 0 | 7 |
+| last60d | 2026-10-26 | 0 | 18 | 1 | 0 | 2 | 18 |
+| 90d | 2026-09-26 | 0 | 21 | 1 | 0 | 2 | 21 |
+| last180d | 2026-06-28 | 0 | 43 | 2 | 0 | 4 | 44 |
+| 360d | 2025-12-30 | 1 | 105 | 2 | 1 | 6 | 108 |
+| last720d | 2025-01-04 | 2 | 196 | 2 | 3 | 6 | 207 |
 
 ## Release assets
 
@@ -82,4 +72,4 @@ Install metadata for gpg-tui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:08:25Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:57:21Z._
